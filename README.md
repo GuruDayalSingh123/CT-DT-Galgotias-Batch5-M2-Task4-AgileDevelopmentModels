@@ -94,3 +94,11 @@
 
 The Agile model enables continuous development through iterative sprints, frequent testing, user feedback, and collaborative teamwork. This approach helps the AI Study Assistant Mobile App evolve efficiently while delivering high-quality features to students.
 
+
+
+
+LUCID CHART SHAREABLE LINK
+
+
+
+https://lucid.app/lucidchart/c0d0454b-90f0-4ddd-8763-73700c0dd45c/edit?viewport_loc=-2821%2C-3397%2C8498%2C3851%2C0_0&invitationId=inv_cb3ae53a-ad89-4b93-89af-6bad00bfd671
